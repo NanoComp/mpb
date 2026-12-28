@@ -1,5 +1,13 @@
 # MPB Release Notes
 
+## MPB 1.12.1
+
+12/28/2026
+
+* Build fixes (#174, #175)
+
+* Bugfix to convergence check in single precision (#172).
+
 ## MPB 1.12
 
 4/3/25
